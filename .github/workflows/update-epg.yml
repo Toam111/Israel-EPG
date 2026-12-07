@@ -13,16 +13,60 @@ jobs:
         run: |
           curl --fail --location \
             https://iptv-epg.org/files/epg-il.xml \
-            -o epg.xml
+            -o source.xml
 
-      - name: Validate EPG
+      - name: Map channel IDs
         run: |
           python3 - <<'PY'
           import xml.etree.ElementTree as ET
-          root = ET.parse("epg.xml").getroot()
-          channels = root.findall("channel")
-          programmes = root.findall("programme")
-          assert channels and programmes
-          print("Channels:", len(channels))
-          print("Programmes:", len(programmes))
+          from datetime import datetime, timezone
+
+          mapping = {
+              "כאן11.il": "channel11.il",
+              "קשת.il": "12keshet.il",
+              "רשת.il": "13reshet.il",
+              "ערוץ24החדש.il": "24.il",
+              "ONE2.il": "one2.il",
+              "ONE.il": "sportone.il",
+          }
+
+          tree = ET.parse("source.xml")
+          root = tree.getroot()
+
+          count = 0
+          for channel in root.findall("channel"):
+              old = channel.get("id")
+              if old in mapping:
+                  channel.set("id", mapping[old])
+                  count += 1
+
+          for programme in root.findall("programme"):
+              old = programme.get("channel")
+              if old in mapping:
+                  programme.set("channel", mapping[old])
+
+          now = datetime.now(timezone.utc)
+          active = 0
+
+          for programme in root.findall("programme"):
+              start = datetime.strptime(
+                  programme.get("start"),
+                  "%Y%m%d%H%M%S %z"
+              )
+              stop = datetime.strptime(
+                  programme.get("stop"),
+                  "%Y%m%d%H%M%S %z"
+              )
+              if start <= now < stop:
+                  active += 1
+
+          assert count > 0, "No channels mapped"
+          assert active > 0, "No current programmes"
+
+          tree.write("epg.xml",
+                     encoding="utf-8",
+                     xml_declaration=True)
+
+          print("Mapped channels:", count)
+          print("Current programmes:", active)
           PY
