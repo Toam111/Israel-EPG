@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: '0 */6 * * *'
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -70,3 +75,22 @@ jobs:
           print("Mapped channels:", count)
           print("Current programmes:", active)
           PY
+               - name: Prepare GitHub Pages
+        if: ${{ vars.EPG_REDISTRIBUTION_ALLOWED == 'true' }}
+        run: |
+          mkdir -p public
+          cp epg.xml public/epg.xml
+
+      - name: Configure Pages
+        if: ${{ vars.EPG_REDISTRIBUTION_ALLOWED == 'true' }}
+        uses: actions/configure-pages@v5
+
+      - name: Upload EPG
+        if: ${{ vars.EPG_REDISTRIBUTION_ALLOWED == 'true' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy EPG
+        if: ${{ vars.EPG_REDISTRIBUTION_ALLOWED == 'true' }}
+        uses: actions/deploy-pages@v4 
