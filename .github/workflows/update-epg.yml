@@ -1,0 +1,28 @@
+name: Israel EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download EPG
+        run: |
+          curl --fail --location \
+            https://iptv-epg.org/files/epg-il.xml \
+            -o epg.xml
+
+      - name: Validate EPG
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("epg.xml").getroot()
+          channels = root.findall("channel")
+          programmes = root.findall("programme")
+          assert channels and programmes
+          print("Channels:", len(channels))
+          print("Programmes:", len(programmes))
+          PY
