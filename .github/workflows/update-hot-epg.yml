@@ -1,0 +1,37 @@
+name: Update HOT EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hot-epg-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download and generate XMLTV
+        run: python3 hot_epg.py
+
+      - name: Commit changed guide
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- hot_epg.xml
+          if git diff --cached --quiet; then
+            echo "Guide unchanged"
+          else
+            git commit -m "Update HOT EPG"
+            git pull --rebase
+            git push
+          fi
