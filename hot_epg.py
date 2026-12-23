@@ -44,7 +44,11 @@ def download_schedule():
         raw = response.read()
         if response.headers.get("Content-Encoding", "").lower() == "gzip":
             raw = gzip.decompress(raw)
-    return json.loads(raw.decode("utf-8-sig"))
+
+    result = json.loads(raw.decode("utf-8-sig"))
+    if isinstance(result, str):
+        result = json.loads(result)
+    return result
 
 
 def parse_time(value):
