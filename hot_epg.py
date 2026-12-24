@@ -21,6 +21,10 @@ DATE_FORMAT = "%Y/%m/%d %H:%M:%S"
 CHANNEL_MAP = {
     "606": ("cinema-family-HOT", "HOT Cinema Family"),
     "575": ("together-YES", "תרבות ישראלית"),
+    "458": ("ftv-il-YES", "ערוץ האופנה הישראלי"),
+    "457": ("design-channel-YES", "ערוץ העיצוב"),
+    "237": ("fox-business-HOT", "Fox Business"),
+    "116": ("euronews-HOT", "Euronews"),
 }
 
 
