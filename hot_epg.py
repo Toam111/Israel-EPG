@@ -20,6 +20,7 @@ DATE_FORMAT = "%Y/%m/%d %H:%M:%S"
 # Add only confirmed channel matches. The XMLTV id must match the M3U tvg-id.
 CHANNEL_MAP = {
     "606": ("cinema-family-HOT", "HOT Cinema Family"),
+    "575": ("together-YES", "תרבות ישראלית"),
 }
 
 
