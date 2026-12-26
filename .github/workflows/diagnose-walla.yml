@@ -1,0 +1,37 @@
+name: Diagnose Walla EPG
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Walla TV Guide
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          from urllib.parse import urlencode
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          today = datetime.now(ZoneInfo("Asia/Jerusalem")).date()
+          url = "https://tv-guide.walla.co.il/?" + urlencode({
+              "provider": "hot",
+              "ts": today.isoformat()
+          })
+
+          with urllib.request.urlopen(url, timeout=30) as r:
+              html = r.read().decode("utf-8", errors="replace")
+              print("HTTP status:", r.status)
+              print("Final URL:", r.geturl())
+              print("HTML length:", len(html))
+              print("TV guide found:", "לוח שידורים" in html)
+              print("Cinema Family found:", any(
+                  s in html.casefold() for s in
+                  ["cinema family", "סינמה פמילי", "סינמה משפחה"]
+              ))
+          PY
