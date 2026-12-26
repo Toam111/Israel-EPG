@@ -1,0 +1,42 @@
+name: Diagnose HOT EPG
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check HOT redirect
+        run: |
+          python3 - <<'PY'
+          import urllib.request
+          import urllib.error
+          from urllib.parse import urlsplit
+          import hot_epg
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  target = urlsplit(newurl)
+                  print("HTTP status:", code)
+                  print("Redirect host:", target.hostname)
+                  print("Redirect path:", target.path)
+                  return None
+
+          urllib.request.install_opener(
+              urllib.request.build_opener(NoRedirect())
+          )
+
+          try:
+              hot_epg.download_schedule()
+              print("Download successful")
+          except urllib.error.HTTPError as e:
+              print("HTTP Error:", e.code)
+          except Exception as e:
+              print("Error:", type(e).__name__)
+          PY
