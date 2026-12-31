@@ -12,206 +12,6 @@
   <channel id="design-channel-YES">
     <display-name lang="he">ערוץ העיצוב</display-name>
   </channel>
-  <programme start="20261230001100 +0200" stop="20261230003500 +0200" channel="design-channel-YES">
-    <title lang="he">חיים טוב</title>
-    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: האם ניתן לחיות בשלווה ובנחת? איך בוחרים מנתח פלסטי? מה עושה רואה חשבון? ומהו תיקשור? כ' עב'.</desc>
-  </programme>
-  <programme start="20261230003500 +0200" stop="20261230011500 +0200" channel="design-channel-YES">
-    <title lang="he">המדריך DIY</title>
-    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם רביולי, בננה לוטי וקינוח תותים.</desc>
-  </programme>
-  <programme start="20261230011500 +0200" stop="20261230012900 +0200" channel="design-channel-YES">
-    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
-    <desc lang="he">מושיק גלאמין מייעץ לסלבריטאים איך לשדרג את הבית ומעניק להם מתנה מרגשת. והפעם: יעל רגב.</desc>
-  </programme>
-  <programme start="20261230012900 +0200" stop="20261230021300 +0200" channel="design-channel-YES">
-    <title lang="he">נפטרים מהבלאגן 3</title>
-    <desc lang="he">דרישות ההורות הותירו את הולי ודארן בנקודת שבירה ואת ביתם בכאוס מבולגן. הצוות נחלץ לעזרתו כדי להפוך אותו למקום מפלט מרגיע עבור הולי, דארן ושני ילדיהם.</desc>
-  </programme>
-  <programme start="20261230021300 +0200" stop="20261230023700 +0200" channel="design-channel-YES">
-    <title lang="he">בית ישראלי</title>
-    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין,היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. הפעם:איך משפצים בית למשפחה עם 2 מתבגרים, האם אפשר לשנות תוכניות קבלן?</desc>
-  </programme>
-  <programme start="20261230023700 +0200" stop="20261230025900 +0200" channel="design-channel-YES">
-    <title lang="he">בית החלומות 2</title>
-    <desc lang="he">דיאה זוממת את האג'נדה הסודית שלה ומנסה להיאבק בחזרה בשליטה על העיצוב מדארן. בינתיים, דארן מקבל מבקר סקרן באתר.</desc>
-  </programme>
-  <programme start="20261230025900 +0200" stop="20261230032000 +0200" channel="design-channel-YES">
-    <title lang="he">מעצבים שיפוץ עם מושיק גלאמין 4</title>
-    <desc lang="he">נוף מרהיב של שדות במושב במרכז הארץ היה ההשראה לצמד מעצבות מוכשרות שהצליח להכניס את הטבע הביתה. וכל מה צריך לדעת לפני שרוכשים את דירה החלומות בפרוייקט חדש!</desc>
-  </programme>
-  <programme start="20261230032000 +0200" stop="20261230033800 +0200" channel="design-channel-YES">
-    <title lang="he">המדריך DIY</title>
-    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם שדרוג נעליים, צמידים ושעונים, ומוצרי איפור.</desc>
-  </programme>
-  <programme start="20261230033800 +0200" stop="20261230040100 +0200" channel="design-channel-YES">
-    <title lang="he">חיים טוב</title>
-    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: על חשיבות מנעד רגשות, הכל על ניתוחים למתיחות פנים, איך התחלתי לכתוב והטרדות מיניות במקום העבודה כ' עב'.</desc>
-  </programme>
-  <programme start="20261230040100 +0200" stop="20261230050300 +0200" channel="design-channel-YES">
-    <title lang="he">תעשו את זה! אוסטרליה</title>
-    <desc lang="he">רגע לפני הגמר הגדול, המתחרים יתחרו ביצירה מהירה שבה יכינו קופת חיסכון מקורית, ויצירת המופת שתקבע את זהות העולים לגמר היא לעצב את חדר השינה שהם רוצים לישון בו.</desc>
-  </programme>
-  <programme start="20261230050300 +0200" stop="20261230051700 +0200" channel="design-channel-YES">
-    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
-    <desc lang="he">מושיק גלאמין מארח סלבס לשיחה אחד על אחד, נותן טיפים לעיצוב הבית שלהם ומעניק להם מתנה אישית ומרגשת. והפעם: מאיה בצלאל.</desc>
-  </programme>
-  <programme start="20261230051700 +0200" stop="20261230054000 +0200" channel="design-channel-YES">
-    <title lang="he">השיפוץ של קרלוס</title>
-    <desc lang="he">קרלוס ספנסר וצוותו ג'רוד וג'ול נמצאים במשימה להחזיר לגיבורי הקהילה על ידי שיפוץ חדר תוך 48 שעות. בפרק הזה אנחנו פוגשים את אן ריילי שעוזרת לנזקקים באבונדייל כבר יותר משני עשורים.</desc>
-  </programme>
-  <programme start="20261230054000 +0200" stop="20261230061000 +0200" channel="design-channel-YES">
-    <title lang="he">המדריך DIY</title>
-    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם שדרוג מחברת, שלט מעוצב לדלת וכרטיס ברכה רומנטי.</desc>
-  </programme>
-  <programme start="20261230061000 +0200" stop="20261230065400 +0200" channel="design-channel-YES">
-    <title lang="he">נפטרים מהבלאגן 2</title>
-    <desc lang="he">רוב ושרון גרים עם שלוש בנותיהם בבית קטן עם שני מוסכים עמוסים. בזמן שהצוות ממיין את הדברים הפיזיים של רוב ושרון, פיטר מתייחס גם לבלגן העמוק במערכת היחסים שלהם.</desc>
-  </programme>
-  <programme start="20261230065400 +0200" stop="20261230073700 +0200" channel="design-channel-YES">
-    <title lang="he">שיגעון של שיפוץ 6</title>
-    <desc lang="he">ג'ף מתמודד עם לקוחה חדשה וקשוחה סביב בעיות תקציב תוך שהוא מנסה לשכנע אותה להרחיב את השיפוץ שלה. בינתיים עוזר העיצוב החדש, אנדרו, מוצא את עצמו בצרות כשהוא חוצה גבולות של התנהגות לא הולמת.</desc>
-  </programme>
-  <programme start="20261230073700 +0200" stop="20261230080000 +0200" channel="design-channel-YES">
-    <title lang="he">מלך השיפוצים 2</title>
-    <desc lang="he">באז מגיע למשפחת ג'יי כשאבא לינדון אובחן כחולה סרטן, ואשתו מחליטה לפנק אותו בסלון חדש. ואז, באז מגיע לקיילי ושון שעשו עבודה נהדרת בשיפוץ הבית העירוני שלהם, אבל אין להם מושג איפה להתחיל בחוץ.</desc>
-  </programme>
-  <programme start="20261230080000 +0200" stop="20261230083000 +0200" channel="design-channel-YES">
-    <title lang="he">בית ישראלי</title>
-    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. והפעם: איך מעצבים חלל משרדים לפי דרישת הלקוח, ומה תפקידו של האגרנום.</desc>
-  </programme>
-  <programme start="20261230083000 +0200" stop="20261230085200 +0200" channel="design-channel-YES">
-    <title lang="he">בית החלומות 2</title>
-    <desc lang="he">העניינים מתחממים במטבח בין המעצב לאדריכל. הגנן לוקח את האדריכל לסיבוב סוער ברחבי בנגקוק בחיפוש אחר השראה עיצובית. דארן משרטט בחירות עיצוביות מאחורי גבה של דיאה.</desc>
-  </programme>
-  <programme start="20261230085200 +0200" stop="20261230091700 +0200" channel="design-channel-YES">
-    <title lang="he">מעצבים שיפוץ עם מושיק גלאמין 2</title>
-    <desc lang="he">עונה חדשה בה מושיק גלאמין חוזר אל השטח, פוגש את בעלי המקצוע הכי טובים ומקבל מהם את העצות הכי טובות לעיצוב ולשיפוץ הבית. והפעם: לבנות או לשפץ? עבודה עם עץ, שימוש בתקציב ועוד. שס"י.</desc>
-  </programme>
-  <programme start="20261230091700 +0200" stop="20261230093900 +0200" channel="design-channel-YES">
-    <title lang="he">שיפוץ ב-48 שעות</title>
-    <desc lang="he">טיה מורי עוזרת לבעלי בתים לורן ודומיניק להפוך את הפטיו מעורר הרחמים שלהם למקום אירוח מושלם.</desc>
-  </programme>
-  <programme start="20261230093900 +0200" stop="20261230100500 +0200" channel="design-channel-YES">
-    <title lang="he">המדריך DIY</title>
-    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם חידוש רהיטים ממתכת, ארונות למטבח, ואיחסון בחדר השינה.</desc>
-  </programme>
-  <programme start="20261230100500 +0200" stop="20261230105200 +0200" channel="design-channel-YES">
-    <title lang="he">תעשו את זה! אוסטרליה</title>
-    <desc lang="he">בגמר הגדול שלושת היוצרים הנותרים מכינים הזמנה תלת ממדית למסיבה ולאחר מכן צריכים ליצור את המסיבה. בסוף הפרק יכתירו את הזוכה של העונה.</desc>
-  </programme>
-  <programme start="20261230105200 +0200" stop="20261230110300 +0200" channel="design-channel-YES">
-    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
-    <desc lang="he">מושיק גלאמין מארח סלבס לשיחה אחד על אחד, נותן טיפים לעיצוב הבית שלהם ומעניק להם מתנה אישית ומרגשת. והפעם: מורן סטויצקי.</desc>
-  </programme>
-  <programme start="20261230110300 +0200" stop="20261230114800 +0200" channel="design-channel-YES">
-    <title lang="he">נפטרים מהבלאגן 3</title>
-    <desc lang="he">דרישות ההורות הותירו את הולי ודארן בנקודת שבירה ואת ביתם בכאוס מבולגן. הצוות נחלץ לעזרתו כדי להפוך אותו למקום מפלט מרגיע עבור הולי, דארן ושני ילדיהם.</desc>
-  </programme>
-  <programme start="20261230114800 +0200" stop="20261230123000 +0200" channel="design-channel-YES">
-    <title lang="he">שיגעון של שיפוץ 7</title>
-    <desc lang="he">ג'ני מנסה להשיב את הכבוד ההדדי בחברה ולא ממש מצליחה, ג'ף מחליט לקחת את העניינים לידיים ומתכנן להוציא את הצוות לגיבוש בניו מקסיקו.</desc>
-  </programme>
-  <programme start="20261230123000 +0200" stop="20261230125300 +0200" channel="design-channel-YES">
-    <title lang="he">מלך השיפוצים</title>
-    <desc lang="he">הראפר אמון וחברתו ג'ני משתוקקים לקחת את הפטיש למטבח הרעוע שלהם, אבל אם הם רוצים להכניס את העבודה לתקציב, הם יצטרכו להפגין קצת איפוק. מיחזור יצירתי ושימוש חוזר חכם בחומרים קיימים.</desc>
-  </programme>
-  <programme start="20261230125300 +0200" stop="20261230131600 +0200" channel="design-channel-YES">
-    <title lang="he">השיפוץ של קרלוס</title>
-    <desc lang="he">קרלוס ספנסר וצוותו נמצאים במשימה להחזיר לגיבורי הקהילה על ידי שיפוץ חדר תוך 48 שעות. בפרק הזה, הם משפצים מטבח עבור טליאי ורוזה פוני שהפכו את הבית שלהם למרחב מאולתר עם אוכל וזמן לכל מה שמבקש.</desc>
-  </programme>
-  <programme start="20261230131600 +0200" stop="20261230133800 +0200" channel="design-channel-YES">
-    <title lang="he">בית החלומות</title>
-    <desc lang="he">בפרק האחרון הזה, בית החלומות נחשף! בק וג'ורג' מוצפים בדמעות של אושר כשהחלום שלהם מתברר כטוב יותר ממה שציפו. הגיע הזמן למסיבת הסיום לכל המעורבים!</desc>
-  </programme>
-  <programme start="20261230133800 +0200" stop="20261230135800 +0200" channel="design-channel-YES">
-    <title lang="he">מעצבים שיפוץ עם מושיק גלאמין</title>
-    <desc lang="he">מושיק גלאמין יוצא לשטח לפגוש את בעלי המקצוע הכי טובים ולקבל מהם את העצות הכי טובות לעיצוב ולשיפוץ הבית. והפעם: טרנדים בוילונות והצללות, שילוב חומרים בחללי הבית ועיצוב מותאם לגיל השלישי. שס"י.</desc>
-  </programme>
-  <programme start="20261230135800 +0200" stop="20261230142000 +0200" channel="design-channel-YES">
-    <title lang="he">שיפוץ ב-48 שעות</title>
-    <desc lang="he">טיה מורי עוזרת לזוג החמוד ג'ונתן וכריס להפוך את חדר השינה הריק שלהם מבד למקום אופנתי אך נוח.</desc>
-  </programme>
-  <programme start="20261230142000 +0200" stop="20261230144600 +0200" channel="design-channel-YES">
-    <title lang="he">המדריך DIY</title>
-    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם חידוש רהיטים ממתכת, ארונות למטבח, ואיחסון בחדר השינה.</desc>
-  </programme>
-  <programme start="20261230144600 +0200" stop="20261230151000 +0200" channel="design-channel-YES">
-    <title lang="he">חיים טוב</title>
-    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: לברוא מציאות גמישות מחשבתית, ניתוחים רפואיים משולבים עם פלסטיקה, על תהליך של פונדקאות ותרומת ביציות וכיצד נגמלים מהתמכרויות? כ' עב'.</desc>
-  </programme>
-  <programme start="20261230151000 +0200" stop="20261230155700 +0200" channel="design-channel-YES">
-    <title lang="he">תעשו את זה! אוסטרליה</title>
-    <desc lang="he">הפעם היוצרים מכינים יצירת ענק. הם צריכים להכין נווה מדבר בחצר. כל יוצר בוחר בכיוון שונה. בסוף יוכרזו הזוכה ומי שיודח ויסיים את חלקו בתחרות.</desc>
-  </programme>
-  <programme start="20261230155700 +0200" stop="20261230161200 +0200" channel="design-channel-YES">
-    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
-    <desc lang="he">מושיק גלאמין מארח סלבס לשיחה אחד על אחד, נותן טיפים לעיצוב הבית שלהם ומעניק להם מתנה אישית ומרגשת. והפעם: יערה פלציג.</desc>
-  </programme>
-  <programme start="20261230161200 +0200" stop="20261230165700 +0200" channel="design-channel-YES">
-    <title lang="he">נפטרים מהבלאגן 2</title>
-    <desc lang="he">לאחר שהגיעו לאוסטרליה מקמבודיה כפליטים, האחיות סוקהם, סוקהי ואמארה הניחו לעומס שלהן להשתלט על בית הוריהן. במסע רגשי לשינוי הבית, הצוות חושף סיפור שלא סופר על הישרדות המשפחה.</desc>
-  </programme>
-  <programme start="20261230165700 +0200" stop="20261230174100 +0200" channel="design-channel-YES">
-    <title lang="he">שיגעון של שיפוץ 5</title>
-    <desc lang="he">ג'ף לא מרוצה מהעבודה של שרה וזה משפיע על מצב הרוח שלו. הוא מהרהר בפתרון למצב תוך כדי ראיון עם מועמדים אפשריים לעמדת מתמחה בחברה.</desc>
-  </programme>
-  <programme start="20261230174100 +0200" stop="20261230180200 +0200" channel="design-channel-YES">
-    <title lang="he">מלך השיפוצים 2</title>
-    <desc lang="he">"בית יונק הדבש" יהיה ההוספיס היחיד לילדים בקווינסלנד והוא צפוי לפתוח את שעריו בדיוק בזמן לחג המולד. באז מגיע כדי להביא קצת אהבה למתקן החדיש הזה על ידי הפיכת החצר האחורית למתקן ראוי לשמו.</desc>
-  </programme>
-  <programme start="20261230180200 +0200" stop="20261230182600 +0200" channel="design-channel-YES">
-    <title lang="he">בית ישראלי</title>
-    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין,היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. הפעם: איך מחדשים בית חיפאי,והאם אפשר לשפץ בית סבתא ישן שלא שופץ מעולם</desc>
-  </programme>
-  <programme start="20261230182600 +0200" stop="20261230184900 +0200" channel="design-channel-YES">
-    <title lang="he">השיפוץ של קרלוס</title>
-    <desc lang="he">קרלוס ספנסר וצוותו ג'רוד וג'ול נמצאים במשימה להחזיר לגיבורי הקהילה על ידי שיפוץ חדר תוך 48 שעות. בפרק הזה, אנחנו במשימה לעזור למוניק קאורי שכל הזמן עוזרת לקהילה שלה עם חבילות מזון למרות המאבקים שלה.</desc>
-  </programme>
-  <programme start="20261230184900 +0200" stop="20261230191000 +0200" channel="design-channel-YES">
-    <title lang="he">בית החלומות</title>
-    <desc lang="he">השיפוץ מתחיל כאשר הצריף הישן מתפרק והמבנה החדש מתחיל. בק וג'ורג' מבצעים שינויים בעיצוב הכללי של הצריף מה שהופך את האדריכל והבנאים לאומללים, ומוסיפים אילוצי זמן ובעיות תקציב לתערובת.</desc>
-  </programme>
-  <programme start="20261230191000 +0200" stop="20261230193300 +0200" channel="design-channel-YES">
-    <title lang="he">חיים טוב</title>
-    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: לברוא מציאות גמישות מחשבתית, ניתוחים רפואיים משולבים עם פלסטיקה, על תהליך של פונדקאות ותרומת ביציות וכיצד נגמלים מהתמכרויות? כ' עב'.</desc>
-  </programme>
-  <programme start="20261230193300 +0200" stop="20261230202300 +0200" channel="design-channel-YES">
-    <title lang="he">תעשו את זה! אוסטרליה</title>
-    <desc lang="he">הפעם משימות היצירה עוסקות במזון, למשימה המשותפת היוצרים מתבקשים ליצור תחפושות בצורת מאכלים שונים, ובמשימת יצירת המופת עליהם להכין דיוקן עצמי ממזון.</desc>
-  </programme>
-  <programme start="20261230202300 +0200" stop="20261230203800 +0200" channel="design-channel-YES">
-    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
-    <desc lang="he">הסלבס באים להתארח אצל מושיק גלאמין. הם יבחרו את התמונה הכי מרגשת שלהם, יעשו DIY בהתאמה אישית ויענו על השאלון של מושיק. הפעם: נטלי דדון.</desc>
-  </programme>
-  <programme start="20261230203800 +0200" stop="20261230212200 +0200" channel="design-channel-YES">
-    <title lang="he">נפטרים מהבלאגן 2</title>
-    <desc lang="he">רוב ושרון גרים עם שלוש בנותיהם בבית קטן עם שני מוסכים עמוסים. בזמן שהצוות ממיין את הדברים הפיזיים של רוב ושרון, פיטר מתייחס גם לבלגן העמוק במערכת היחסים שלהם.</desc>
-  </programme>
-  <programme start="20261230212200 +0200" stop="20261230215300 +0200" channel="design-channel-YES">
-    <title lang="he">המדריך DIY</title>
-    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם תאורת לד, עיצוב חדר שינה רומנטי ובריכת נוי בחצר.</desc>
-  </programme>
-  <programme start="20261230215300 +0200" stop="20261230221300 +0200" channel="design-channel-YES">
-    <title lang="he">מלך השיפוצים 2</title>
-    <desc lang="he">באז מבקר בבית שעזר לבנות לפני 30 שנה. הבעלים קיילי תלשה את חדר האמבטיה הישן והשאירה את הבית עם חדר אמבטיה אחד קטן בלבד ל-4 בנות ואבא אחד. אז לבאז יש בד ריק לעבוד איתו.</desc>
-  </programme>
-  <programme start="20261230221300 +0200" stop="20261230223700 +0200" channel="design-channel-YES">
-    <title lang="he">בית ישראלי</title>
-    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין,היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. הפעם:איך משפצים בית למשפחה עם 2 מתבגרים, האם אפשר לשנות תוכניות קבלן?</desc>
-  </programme>
-  <programme start="20261230223700 +0200" stop="20261230230000 +0200" channel="design-channel-YES">
-    <title lang="he">שיפוץ ב-48 שעות</title>
-    <desc lang="he">טיה מורי עוזרת למייק ואמה לשדרג את חדר השמש המפוזר שלהם לחלל רב-תכליתי מואר ורענן.</desc>
-  </programme>
-  <programme start="20261230230000 +0200" stop="20261230232000 +0200" channel="design-channel-YES">
-    <title lang="he">מעצבים שיפוץ עם מושיק גלאמין</title>
-    <desc lang="he">פנאי. פרק 11: מושיק גלאמין יוצא אל השטח לפגוש את בעלי המקצוע הכי טובים ולקבל מהם את העצות הכי טובות לעיצוב ולשיפוץ הבית. והפעם: מתחמי עבודה, מיזוג אוויר, מבנים יבילים ועוד. שס"י.</desc>
-  </programme>
-  <programme start="20261230232000 +0200" stop="20261231002600 +0200" channel="design-channel-YES">
-    <title lang="he">תעשו את זה! אוסטרליה</title>
-    <desc lang="he">בפרק זה, המתחרים ממחזרים ומייעדים מחדש חומרים שנזרקו לאשפה.</desc>
-  </programme>
   <programme start="20261231002600 +0200" stop="20261231005200 +0200" channel="design-channel-YES">
     <title lang="he">חיים טוב</title>
     <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: מה חשוב לדעת כשמשכירים דירה? איך מתאימים את התא המשפחתי לעולם משתנה? כל מה שחשוב לדעת על עולם האסתטיקה ואיך מכינים ילד לכיתה א. כ' עב'.</desc>
@@ -620,341 +420,217 @@
     <title lang="he">שיפוץ ב-48 שעות</title>
     <desc lang="he">טיה מורי עוזרת להורים הטריים, ורונדה ואקאש, להפוך את חלל הבר שלהם לחדר המשחקים המושלם עבור הפעוט שלהם.</desc>
   </programme>
-  <programme start="20261230000000 +0200" stop="20261230003000 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230003000 +0200" stop="20261230004200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230004200 +0200" stop="20261230010000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230010000 +0200" stop="20261230011200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230011200 +0200" stop="20261230013000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230013000 +0200" stop="20261230014200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230014200 +0200" stop="20261230020000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230020000 +0200" stop="20261230021200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230021200 +0200" stop="20261230023000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230023000 +0200" stop="20261230024200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230024200 +0200" stop="20261230030000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230030000 +0200" stop="20261230031200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230031200 +0200" stop="20261230033000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230033000 +0200" stop="20261230034200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230034200 +0200" stop="20261230040000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230040000 +0200" stop="20261230041200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230041200 +0200" stop="20261230043000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230043000 +0200" stop="20261230044200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230044200 +0200" stop="20261230050000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230050000 +0200" stop="20261230051200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230051200 +0200" stop="20261230053000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230053000 +0200" stop="20261230054200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230054200 +0200" stop="20261230060000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230060000 +0200" stop="20261230061200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230061200 +0200" stop="20261230063000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230063000 +0200" stop="20261230064200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230064200 +0200" stop="20261230070000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230070000 +0200" stop="20261230071200 +0200" channel="euronews-HOT">
-    <title lang="he">תתעורר אירופה</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230071200 +0200" stop="20261230073000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230073000 +0200" stop="20261230074200 +0200" channel="euronews-HOT">
-    <title lang="he">תתעורר אירופה</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230074200 +0200" stop="20261230080000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230080000 +0200" stop="20261230081000 +0200" channel="euronews-HOT">
-    <title lang="he">תתעורר אירופה</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230081000 +0200" stop="20261230083000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230083000 +0200" stop="20261230084200 +0200" channel="euronews-HOT">
-    <title lang="he">תתעורר אירופה</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230084200 +0200" stop="20261230090000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230090000 +0200" stop="20261230093000 +0200" channel="euronews-HOT">
-    <title lang="he">אירופה היום</title>
-    <desc lang="he">חדשות מתפרצות. ניתוח מעמיק של הסיפורים הגדולים ביותר העולים לכותרות באירופה וברחבי העולם.</desc>
-  </programme>
-  <programme start="20261230093000 +0200" stop="20261230094200 +0200" channel="euronews-HOT">
-    <title lang="he">תתעורר אירופה</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230094200 +0200" stop="20261230094800 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230094800 +0200" stop="20261230100000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230100000 +0200" stop="20261230103000 +0200" channel="euronews-HOT">
-    <title lang="he">אירופה היום</title>
-    <desc lang="he">חדשות מתפרצות. ניתוח מעמיק של הסיפורים הגדולים ביותר העולים לכותרות באירופה וברחבי העולם.</desc>
-  </programme>
-  <programme start="20261230103000 +0200" stop="20261230104600 +0200" channel="euronews-HOT">
-    <title lang="he">תתעורר אירופה</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230104600 +0200" stop="20261230110000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230110000 +0200" stop="20261230113000 +0200" channel="euronews-HOT">
-    <title lang="he">אירופה היום</title>
-    <desc lang="he">חדשות מתפרצות. ניתוח מעמיק של הסיפורים הגדולים ביותר העולים לכותרות באירופה וברחבי העולם.</desc>
-  </programme>
-  <programme start="20261230113000 +0200" stop="20261230114200 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230114200 +0200" stop="20261230120000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230120000 +0200" stop="20261230121200 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230121200 +0200" stop="20261230123000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230123000 +0200" stop="20261230124200 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230124200 +0200" stop="20261230131200 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230131200 +0200" stop="20261230133000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230133000 +0200" stop="20261230134300 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230134300 +0200" stop="20261230140000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230140000 +0200" stop="20261230143000 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230143000 +0200" stop="20261230144300 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230144300 +0200" stop="20261230150000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230150000 +0200" stop="20261230151200 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230151200 +0200" stop="20261230153000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230153000 +0200" stop="20261230154200 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230154200 +0200" stop="20261230160000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230160000 +0200" stop="20261230161200 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230161200 +0200" stop="20261230163000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230163000 +0200" stop="20261230164200 +0200" channel="euronews-HOT">
-    <title lang="he">Euronews עכשיו</title>
-    <desc lang="he">סקירת הכותרות והסיפורים הכי עדכניים שקורים מסביב לעולם.</desc>
-  </programme>
-  <programme start="20261230164200 +0200" stop="20261230170000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230170000 +0200" stop="20261230171200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230171200 +0200" stop="20261230173000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230173000 +0200" stop="20261230174200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230174200 +0200" stop="20261230180000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230180000 +0200" stop="20261230181200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230181200 +0200" stop="20261230183000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230183000 +0200" stop="20261230184200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230184200 +0200" stop="20261230190000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230190000 +0200" stop="20261230193000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230193000 +0200" stop="20261230194200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230194200 +0200" stop="20261230203000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230203000 +0200" stop="20261230204200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230204200 +0200" stop="20261230213000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230213000 +0200" stop="20261230214200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230214200 +0200" stop="20261230220000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230220000 +0200" stop="20261230221200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230221200 +0200" stop="20261230223500 +0200" channel="euronews-HOT">
-    <title lang="he">הזירה</title>
-    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
-  </programme>
-  <programme start="20261230223500 +0200" stop="20261230230000 +0200" channel="euronews-HOT">
-    <title lang="he">הזירה</title>
-    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
-  </programme>
-  <programme start="20261230230000 +0200" stop="20261230231200 +0200" channel="euronews-HOT">
-    <title lang="he">התחקיר האירופי</title>
-    <desc lang="he">חדשות.</desc>
-  </programme>
-  <programme start="20261230231200 +0200" stop="20261230233500 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
-  </programme>
-  <programme start="20261230233500 +0200" stop="20261231000000 +0200" channel="euronews-HOT">
-    <title lang="he">חדשות</title>
-    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  <programme start="20270102000100 +0200" stop="20270102002300 +0200" channel="design-channel-YES">
+    <title lang="he">שיפוץ ב-48 שעות</title>
+    <desc lang="he">טיה מורי עוזרת לזוג החמוד ג'ונתן וכריס להפוך את חדר השינה הריק שלהם מבד למקום אופנתי אך נוח.</desc>
+  </programme>
+  <programme start="20270102002300 +0200" stop="20270102004500 +0200" channel="design-channel-YES">
+    <title lang="he">שיפוץ ב-48 שעות</title>
+    <desc lang="he">טיה מורי עוזרת לבני הזוג דולי וג'ורדן להפוך את המוסך העמוס שלהם לחלל בידור מהנה ומגניב.</desc>
+  </programme>
+  <programme start="20270102004500 +0200" stop="20270102010700 +0200" channel="design-channel-YES">
+    <title lang="he">שיפוץ ב-48 שעות</title>
+    <desc lang="he">טיה מורי עוזרת לבעלי בתים לורן ודומיניק להפוך את הפטיו מעורר הרחמים שלהם למקום אירוח מושלם.</desc>
+  </programme>
+  <programme start="20270102010700 +0200" stop="20270102013700 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם פסטה זוקיני, סלט טאבולה וקינוח מפירות יבשים.</desc>
+  </programme>
+  <programme start="20270102013700 +0200" stop="20270102020100 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם סריגה, טרנד השרוולים, שילוב הדפסים, ואופנה יד שנייה.</desc>
+  </programme>
+  <programme start="20270102020100 +0200" stop="20270102022500 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם מה ללבוש לדייט, מעילי פרווה, ותיקים</desc>
+  </programme>
+  <programme start="20270102022500 +0200" stop="20270102024700 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם גאדג'טים מגניבים, כפפות לטלפון חכם והאקים לסמרטפון.</desc>
+  </programme>
+  <programme start="20270102024700 +0200" stop="20270102032100 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם טיפים לצילום באינסטגרם, מגנטים מתמונות וכל סודות הסטוריז.</desc>
+  </programme>
+  <programme start="20270102032100 +0200" stop="20270102034500 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: על חשיבות מנעד רגשות, הכל על ניתוחים למתיחות פנים, איך התחלתי לכתוב והטרדות מיניות במקום העבודה כ' עב'.</desc>
+  </programme>
+  <programme start="20270102034500 +0200" stop="20270102040500 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: מהו הכוח של האהבה? הכל על ניתוחים להגדלות חזה, מודל חמשת הניצוצות בדרך לשינוי ומה חשוב לדעת בכל הנוגע לתאונות עבודה כ' עב'.</desc>
+  </programme>
+  <programme start="20270102040500 +0200" stop="20270102042900 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: מהו הכוח של התודה? הכל על ניתוחים לשיפוץ הפנים, טיפים בעיצוב הבית ואיך מגישים תביעות סיעוד כ' עב'.</desc>
+  </programme>
+  <programme start="20270102042900 +0200" stop="20270102045200 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: לברוא מציאות גמישות מחשבתית, ניתוחים רפואיים משולבים עם פלסטיקה, על תהליך של פונדקאות ותרומת ביציות וכיצד נגמלים מהתמכרויות? כ' עב'.</desc>
+  </programme>
+  <programme start="20270102045200 +0200" stop="20270102051600 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: האם ניתן לחיות בשלווה ובנחת? איך בוחרים מנתח פלסטי? מה עושה רואה חשבון? ומהו תיקשור? כ' עב'.</desc>
+  </programme>
+  <programme start="20270102051600 +0200" stop="20270102054200 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. והפעם: הכל אודות גגות, התחדשות עירונית ועיצוב גינה מאפס.</desc>
+  </programme>
+  <programme start="20270102054200 +0200" stop="20270102060800 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. והפעם: איך בוחרים וילונות? ואיך מעצבים דירת רווקים נחשקת.</desc>
+  </programme>
+  <programme start="20270102060800 +0200" stop="20270102063800 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. והפעם: איך מעצבים חלל משרדים לפי דרישת הלקוח, ומה תפקידו של האגרנום.</desc>
+  </programme>
+  <programme start="20270102063800 +0200" stop="20270102070100 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין,היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. הפעם: איך מחדשים בית חיפאי,והאם אפשר לשפץ בית סבתא ישן שלא שופץ מעולם</desc>
+  </programme>
+  <programme start="20270102070100 +0200" stop="20270102072600 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין,היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. הפעם:איך משפצים בית למשפחה עם 2 מתבגרים, האם אפשר לשנות תוכניות קבלן?</desc>
+  </programme>
+  <programme start="20270102072600 +0200" stop="20270102080000 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם טיפים לצילום באינסטגרם, מגנטים מתמונות וכל סודות הסטוריז.</desc>
+  </programme>
+  <programme start="20270102080000 +0200" stop="20270102081400 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם חידוש שידת החתלה, מזכרת מהתינוק וטרנד הפרינטבלס.</desc>
+  </programme>
+  <programme start="20270102081400 +0200" stop="20270102085200 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם משחת שיניים טבעית, עוגיות גרנולה ומשקה קקאו מעלף.</desc>
+  </programme>
+  <programme start="20270102085200 +0200" stop="20270102091700 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם עציצי גולגולת, טיפים לפשניסטה והטרנד הטרופי.</desc>
+  </programme>
+  <programme start="20270102091700 +0200" stop="20270102094200 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. קופת חיסכון מגניבה, חד קרן ממטאטא ועיצוב אלבום תמונות.</desc>
+  </programme>
+  <programme start="20270102094200 +0200" stop="20270102095800 +0200" channel="design-channel-YES">
+    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
+    <desc lang="he">ושיק גלאמין מארח סלבס לשיחה אחד על אחד, נותן טיפים לעיצוב הבית שלהם ומעניק להם מתנה אישית ומרגשת. והפעם: שאולי בדישי.</desc>
+  </programme>
+  <programme start="20270102095800 +0200" stop="20270102101200 +0200" channel="design-channel-YES">
+    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
+    <desc lang="he">מושיק גלאמין מארח סלבס לשיחה אחד על אחד, נותן טיפים לעיצוב הבית שלהם ומעניק להם מתנה אישית ומרגשת. והפעם: יערה פלציג.</desc>
+  </programme>
+  <programme start="20270102101200 +0200" stop="20270102102500 +0200" channel="design-channel-YES">
+    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
+    <desc lang="he">מושיק גלאמין מארח סלבס לשיחה אחד על אחד, נותן טיפים לעיצוב הבית שלהם ומעניק להם מתנה אישית ומרגשת. והפעם: שלי גפני.</desc>
+  </programme>
+  <programme start="20270102102500 +0200" stop="20270102103900 +0200" channel="design-channel-YES">
+    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
+    <desc lang="he">מושיק גלאמין מייעץ לסלבריטאים איך לשדרג את הבית ומעניק להם מתנה מרגשת. והפעם: ליהיא גרינר.</desc>
+  </programme>
+  <programme start="20270102103900 +0200" stop="20270102105100 +0200" channel="design-channel-YES">
+    <title lang="he">כמו בבית: עם מושיק גלאמין</title>
+    <desc lang="he">מושיק גלאמין מארח סלבס לשיחה אחד על אחד, נותן טיפים לעיצוב הבית שלהם ומעניק להם מתנה אישית ומרגשת. והפעם: סנדרה רינגלר.</desc>
+  </programme>
+  <programme start="20270102105100 +0200" stop="20270102113100 +0200" channel="design-channel-YES">
+    <title lang="he">נפטרים מהבלאגן 2</title>
+    <desc lang="he">סטיב ומריה עברו זמנים קשים. פיטר עוזר להם לראות שהם חיים בעבר על ידי היתלות בשרידים מחייהם הקודמים, בעוד שרי יוצרת אזור בילוי מדהים כדי לאחד את המשפחה מחדש.</desc>
+  </programme>
+  <programme start="20270102113100 +0200" stop="20270102121600 +0200" channel="design-channel-YES">
+    <title lang="he">נפטרים מהבלאגן 2</title>
+    <desc lang="he">לאחר שהגיעו לאוסטרליה מקמבודיה כפליטים, האחיות סוקהם, סוקהי ואמארה הניחו לעומס שלהן להשתלט על בית הוריהן. במסע רגשי לשינוי הבית, הצוות חושף סיפור שלא סופר על הישרדות המשפחה.</desc>
+  </programme>
+  <programme start="20270102121600 +0200" stop="20270102130000 +0200" channel="design-channel-YES">
+    <title lang="he">נפטרים מהבלאגן 2</title>
+    <desc lang="he">דין האב החד-הורי לשניים מילא את ביתו ביותר מ-600 משחקי קופסה ותרבות מדע בדיוני פופ, שלדעתו מגדירים את אופיו. פיטר מאתגר את דין להתעמת עם מי שהוא ולקבל שהוא מספיק בלי כל הדברים שלו.</desc>
+  </programme>
+  <programme start="20270102130000 +0200" stop="20270102134400 +0200" channel="design-channel-YES">
+    <title lang="he">נפטרים מהבלאגן 2</title>
+    <desc lang="he">מישל ודניס אוהבים את חיי העיר, אבל עם שני ילדים מתחת לגיל שש הם מוצפים בבלגן. החלל עמוס בחפצים, כולל אוסף הרובוטריקים הגדול של דניס. הצוות מתמודד עם פתרונות למגורים פרקטיים בדירה.</desc>
+  </programme>
+  <programme start="20270102134400 +0200" stop="20270102143000 +0200" channel="design-channel-YES">
+    <title lang="he">נפטרים מהבלאגן 3</title>
+    <desc lang="he">בק וג'וליאן טובעים בבלגן מאז שבניין הדירות הסמוך נשרף, וג'וליאן לקה בהתקף לב. בזמן שפיטר דוחף את בק להפסיק להסיט רגשות, הצוות נאבק כדי לסיים שיפוץ שאפתני.</desc>
+  </programme>
+  <programme start="20270102143000 +0200" stop="20270102151300 +0200" channel="design-channel-YES">
+    <title lang="he">שיגעון של שיפוץ 6</title>
+    <desc lang="he">ג'ף וגייג' נקלעים למשבר במפגש בין מציאות לחלומות על עתיד משותף, סבתא של ג'ף מתגלה כלקוחה קשה, וגם זוילה יוצאת נגדו.</desc>
+  </programme>
+  <programme start="20270102151300 +0200" stop="20270102155600 +0200" channel="design-channel-YES">
+    <title lang="he">שיגעון של שיפוץ 6</title>
+    <desc lang="he">ג'ף וזוילה רבים כל הזמן על ניקיון הבית, וג'ף דורש שהם ילכו יחד לטיפול. ליסה חושבת שהבית שג'ף עיצב לה רדוף רוחות, וג'ף מציע לישון שם להוכיח לה שזה לא נכון.</desc>
+  </programme>
+  <programme start="20270102155600 +0200" stop="20270102163900 +0200" channel="design-channel-YES">
+    <title lang="he">שיגעון של שיפוץ 6</title>
+    <desc lang="he">כאשר כל הצוות נוסע לשיקגו כדי לחגוג את החתונה של ג'ני, ג'ף מתעמת עם מתכנן החתונות.</desc>
+  </programme>
+  <programme start="20270102163900 +0200" stop="20270102172200 +0200" channel="design-channel-YES">
+    <title lang="he">שיגעון של שיפוץ 6</title>
+    <desc lang="he">מאנקי מובהל לטיפול וטרינרי. ג'ף, גייג' וזוילה הולכים לטיפול פסיכולוגי, והמשרד כמרקחה.</desc>
+  </programme>
+  <programme start="20270102172200 +0200" stop="20270102180600 +0200" channel="design-channel-YES">
+    <title lang="he">שיגעון של שיפוץ 6</title>
+    <desc lang="he">בעיות לוגיסטיות וכלכליות מלחיצות את ג'ף, ובנוסף לזה הוא גם משפץ את ביתה של סבתו. אנדרו מרגיש שגייג' לא סומך עליו ומנסה לזכות באמונו.</desc>
+  </programme>
+  <programme start="20270102180600 +0200" stop="20270102182900 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: על חשיבות מנעד רגשות, הכל על ניתוחים למתיחות פנים, איך התחלתי לכתוב והטרדות מיניות במקום העבודה כ' עב'.</desc>
+  </programme>
+  <programme start="20270102182900 +0200" stop="20270102184900 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: מהו הכוח של האהבה? הכל על ניתוחים להגדלות חזה, מודל חמשת הניצוצות בדרך לשינוי ומה חשוב לדעת בכל הנוגע לתאונות עבודה כ' עב'.</desc>
+  </programme>
+  <programme start="20270102184900 +0200" stop="20270102191300 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: מהו הכוח של התודה? הכל על ניתוחים לשיפוץ הפנים, טיפים בעיצוב הבית ואיך מגישים תביעות סיעוד כ' עב'.</desc>
+  </programme>
+  <programme start="20270102191300 +0200" stop="20270102193700 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: לברוא מציאות גמישות מחשבתית, ניתוחים רפואיים משולבים עם פלסטיקה, על תהליך של פונדקאות ותרומת ביציות וכיצד נגמלים מהתמכרויות? כ' עב'.</desc>
+  </programme>
+  <programme start="20270102193700 +0200" stop="20270102200000 +0200" channel="design-channel-YES">
+    <title lang="he">חיים טוב</title>
+    <desc lang="he">כל העצות והמומחים שיעזרו לכם לחיות טוב. והפעם: האם ניתן לחיות בשלווה ובנחת? איך בוחרים מנתח פלסטי? מה עושה רואה חשבון? ומהו תיקשור? כ' עב'.</desc>
+  </programme>
+  <programme start="20270102200000 +0200" stop="20270102202800 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם שרשרת מקסיקנית, ערכה לטיסה ואריזת מתנה.</desc>
+  </programme>
+  <programme start="20270102202800 +0200" stop="20270102210700 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים.</desc>
+  </programme>
+  <programme start="20270102210700 +0200" stop="20270102212900 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם שדרוג בגדים, תיקים וציוד לימודי.</desc>
+  </programme>
+  <programme start="20270102212900 +0200" stop="20270102215000 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם שדרוג הנייד, איחסון תכשיטים, וטרנד הפאצ'ים.</desc>
+  </programme>
+  <programme start="20270102215000 +0200" stop="20270102220700 +0200" channel="design-channel-YES">
+    <title lang="he">המדריך DIY</title>
+    <desc lang="he">מדריך עשה זאת בעצמך עם כל הטיפים, השדרוגים, והמומחים הכי שווים. והפעם שדרוג נעליים, צמידים ושעונים, ומוצרי איפור.</desc>
+  </programme>
+  <programme start="20270102220700 +0200" stop="20270102223200 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין,היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. הפעם:איך משפצים בית למשפחה עם 2 מתבגרים, האם אפשר לשנות תוכניות קבלן?</desc>
+  </programme>
+  <programme start="20270102223200 +0200" stop="20270102225900 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. והפעם: בואו לפגוש מעצבת שעיצבה את הבית שלה ומה האתגרים בעיצוב עצמי.</desc>
+  </programme>
+  <programme start="20270102225900 +0200" stop="20270102232600 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. כי הכול מתחיל בבית. כ' עב'.</desc>
+  </programme>
+  <programme start="20270102232600 +0200" stop="20270102235400 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. כי הכול מתחיל בבית. כ' עב'.</desc>
+  </programme>
+  <programme start="20270102235400 +0200" stop="20270103001800 +0200" channel="design-channel-YES">
+    <title lang="he">בית ישראלי</title>
+    <desc lang="he">תכנית חדשה בהנחיית מושיק גלאמין, היוצאת למסע בין בתים מעוררי השראה וחושפת את הסיפורים, העיצוב, היצירתיות והסגנון הישראלי שמאחוריהם. כי הכול מתחיל בבית. כ' עב'.</desc>
   </programme>
   <programme start="20261231000000 +0200" stop="20261231001500 +0200" channel="euronews-HOT">
     <title lang="he">התחקיר האירופי</title>
@@ -1616,101 +1292,377 @@
     <title lang="he">תוצרת אירופה</title>
     <desc lang="he">"מיוצר באירופה" שואלת האם חברות אירופיות עדיין מובילות את העולם - ונכנסת אל תוך המפעלים כדי לגלות זאת.</desc>
   </programme>
-  <programme start="20261230000000 +0200" stop="20261230010000 +0200" channel="fox-business-HOT">
-    <title lang="he">מהדורת ערב</title>
+  <programme start="20270102000000 +0200" stop="20270102001500 +0200" channel="euronews-HOT">
+    <title lang="he">התחקיר האירופי</title>
     <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230010000 +0200" stop="20261230020000 +0200" channel="fox-business-HOT">
-    <title lang="he">קאדלואו</title>
-    <desc lang="he">כלכלה.</desc>
+  <programme start="20270102001500 +0200" stop="20270102003000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230020000 +0200" stop="20261230030000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102003000 +0200" stop="20270102004200 +0200" channel="euronews-HOT">
+    <title lang="he">התחקיר האירופי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230030000 +0200" stop="20261230040000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102004200 +0200" stop="20270102010000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230040000 +0200" stop="20261230050000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102010000 +0200" stop="20270102011200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230050000 +0200" stop="20261230060000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102011200 +0200" stop="20270102013000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230060000 +0200" stop="20261230070000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102013000 +0200" stop="20270102014200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230070000 +0200" stop="20261230080000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102014200 +0200" stop="20270102020000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230080000 +0200" stop="20261230090000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102020000 +0200" stop="20270102021200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230090000 +0200" stop="20261230100000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102021200 +0200" stop="20270102023000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230100000 +0200" stop="20261230110000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102023000 +0200" stop="20270102024200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230110000 +0200" stop="20261230120000 +0200" channel="fox-business-HOT">
-    <title lang="he">אגדות ושקרים</title>
-    <desc lang="he">תעודה.</desc>
+  <programme start="20270102024200 +0200" stop="20270102030000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230120000 +0200" stop="20261230130000 +0200" channel="fox-business-HOT">
-    <title lang="he">תחזית מזג האוויר בפוקס</title>
-    <desc lang="he">תחזית מזג האוויר בפוקס.</desc>
+  <programme start="20270102030000 +0200" stop="20270102033000 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230130000 +0200" stop="20261230140000 +0200" channel="fox-business-HOT">
-    <title lang="he">כסף גדול על הבוקר</title>
-    <desc lang="he">פיננסים.</desc>
+  <programme start="20270102033000 +0200" stop="20270102034200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230140000 +0200" stop="20261230150000 +0200" channel="fox-business-HOT">
-    <title lang="he">כסף גדול על הבוקר</title>
-    <desc lang="he">פיננסים.</desc>
+  <programme start="20270102034200 +0200" stop="20270102040000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230150000 +0200" stop="20261230160000 +0200" channel="fox-business-HOT">
-    <title lang="he">כסף גדול על הבוקר</title>
-    <desc lang="he">פיננסים.</desc>
+  <programme start="20270102040000 +0200" stop="20270102041200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230160000 +0200" stop="20261230170000 +0200" channel="fox-business-HOT">
-    <title lang="he">וארני ושות'</title>
-    <desc lang="he">דוח עסקים.</desc>
+  <programme start="20270102041200 +0200" stop="20270102043000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230170000 +0200" stop="20261230180000 +0200" channel="fox-business-HOT">
-    <title lang="he">וארני ושות'</title>
-    <desc lang="he">דוח עסקים.</desc>
+  <programme start="20270102043000 +0200" stop="20270102044200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230180000 +0200" stop="20261230190000 +0200" channel="fox-business-HOT">
-    <title lang="he">וארני ושות'</title>
-    <desc lang="he">דוח עסקים.</desc>
+  <programme start="20270102044200 +0200" stop="20270102050000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230190000 +0200" stop="20261230200000 +0200" channel="fox-business-HOT">
-    <title lang="he">התכנית הפיננסית</title>
-    <desc lang="he">התכנית כוללת חדשות פיננסיות וניתוחים תוך ניצול הרקע הנרחב של המנחים ברנברג, דיאנג'ליס וריגס בכלכלה, בשווקים ובמדיניות. התוכנית מסקרת את הסיפורים הפיננסיים המובילים של יום העסקים מזוויות שונות.</desc>
+  <programme start="20270102050000 +0200" stop="20270102051200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230200000 +0200" stop="20261230210000 +0200" channel="fox-business-HOT">
-    <title lang="he">התכנית הפיננסית</title>
-    <desc lang="he">התכנית כוללת חדשות פיננסיות וניתוחים תוך ניצול הרקע הנרחב של המנחים ברנברג, דיאנג'ליס וריגס בכלכלה, בשווקים ובמדיניות. התוכנית מסקרת את הסיפורים הפיננסיים המובילים של יום העסקים מזוויות שונות.</desc>
+  <programme start="20270102051200 +0200" stop="20270102053000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230210000 +0200" stop="20261230220000 +0200" channel="fox-business-HOT">
-    <title lang="he">עושים כסף עם צ'ארלס פיין</title>
-    <desc lang="he">פיננסים.</desc>
+  <programme start="20270102053000 +0200" stop="20270102054200 +0200" channel="euronews-HOT">
+    <title lang="he">סוף-שבוע גלובלי</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230220000 +0200" stop="20261230230000 +0200" channel="fox-business-HOT">
-    <title lang="he">הספירה לאחור</title>
-    <desc lang="he">דוח עסקים.</desc>
+  <programme start="20270102054200 +0200" stop="20270102060000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
-  <programme start="20261230230000 +0200" stop="20261231000000 +0200" channel="fox-business-HOT">
-    <title lang="he">קאדלואו</title>
-    <desc lang="he">כלכלה.</desc>
+  <programme start="20270102060000 +0200" stop="20270102061200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102061200 +0200" stop="20270102063000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102063000 +0200" stop="20270102064200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102064200 +0200" stop="20270102070000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102070000 +0200" stop="20270102071200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102071200 +0200" stop="20270102073500 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102073500 +0200" stop="20270102080000 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102080000 +0200" stop="20270102081200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102081200 +0200" stop="20270102083500 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102083500 +0200" stop="20270102085000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102085000 +0200" stop="20270102090000 +0200" channel="euronews-HOT">
+    <title lang="he">תוצרת אירופה</title>
+    <desc lang="he">"מיוצר באירופה" שואלת האם חברות אירופיות עדיין מובילות את העולם - ונכנסת אל תוך המפעלים כדי לגלות זאת.</desc>
+  </programme>
+  <programme start="20270102090000 +0200" stop="20270102091200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102091200 +0200" stop="20270102093000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102093000 +0200" stop="20270102094200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102094200 +0200" stop="20270102100000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102100000 +0200" stop="20270102101200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102101200 +0200" stop="20270102103500 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102103500 +0200" stop="20270102110000 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102110000 +0200" stop="20270102111200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102111200 +0200" stop="20270102113000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102113000 +0200" stop="20270102114100 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102114100 +0200" stop="20270102114700 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102114700 +0200" stop="20270102120000 +0200" channel="euronews-HOT">
+    <title lang="he">תוצרת אירופה</title>
+    <desc lang="he">"מיוצר באירופה" שואלת האם חברות אירופיות עדיין מובילות את העולם - ונכנסת אל תוך המפעלים כדי לגלות זאת.</desc>
+  </programme>
+  <programme start="20270102120000 +0200" stop="20270102121200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102121200 +0200" stop="20270102123000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102123000 +0200" stop="20270102124500 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102124500 +0200" stop="20270102130000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102130000 +0200" stop="20270102131200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102131200 +0200" stop="20270102133500 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102133500 +0200" stop="20270102140000 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102140000 +0200" stop="20270102141200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102141200 +0200" stop="20270102143000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102143000 +0200" stop="20270102144000 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102144000 +0200" stop="20270102144800 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102144800 +0200" stop="20270102150000 +0200" channel="euronews-HOT">
+    <title lang="he">תוצרת אירופה</title>
+    <desc lang="he">"מיוצר באירופה" שואלת האם חברות אירופיות עדיין מובילות את העולם - ונכנסת אל תוך המפעלים כדי לגלות זאת.</desc>
+  </programme>
+  <programme start="20270102150000 +0200" stop="20270102151200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102151200 +0200" stop="20270102153000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102153000 +0200" stop="20270102154200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102154200 +0200" stop="20270102160000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102160000 +0200" stop="20270102161200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102161200 +0200" stop="20270102163000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102163000 +0200" stop="20270102164500 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102164500 +0200" stop="20270102170000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102170000 +0200" stop="20270102171200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102171200 +0200" stop="20270102173500 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102173500 +0200" stop="20270102180000 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102180000 +0200" stop="20270102181200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102181200 +0200" stop="20270102183000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102183000 +0200" stop="20270102184100 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102184100 +0200" stop="20270102184800 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102184800 +0200" stop="20270102190000 +0200" channel="euronews-HOT">
+    <title lang="he">תוצרת אירופה</title>
+    <desc lang="he">"מיוצר באירופה" שואלת האם חברות אירופיות עדיין מובילות את העולם - ונכנסת אל תוך המפעלים כדי לגלות זאת.</desc>
+  </programme>
+  <programme start="20270102190000 +0200" stop="20270102191100 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102191100 +0200" stop="20270102193000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102193000 +0200" stop="20270102194200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102194200 +0200" stop="20270102200000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102200000 +0200" stop="20270102201200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102201200 +0200" stop="20270102203500 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102203500 +0200" stop="20270102210000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102210000 +0200" stop="20270102211200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102211200 +0200" stop="20270102213500 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102213500 +0200" stop="20270102220000 +0200" channel="euronews-HOT">
+    <title lang="he">הזירה</title>
+    <desc lang="he">התוכנית השבועית של יורוניוז, שבה הקולות הישירים ביותר באירופה מתעמתים בנוגע לדיונים הפוליטיים הגדולים ביותר ביבשת.</desc>
+  </programme>
+  <programme start="20270102220000 +0200" stop="20270102221200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102221200 +0200" stop="20270102223000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102223000 +0200" stop="20270102223700 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102223700 +0200" stop="20270102224900 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102224900 +0200" stop="20270102230000 +0200" channel="euronews-HOT">
+    <title lang="he">תוצרת אירופה</title>
+    <desc lang="he">"מיוצר באירופה" שואלת האם חברות אירופיות עדיין מובילות את העולם - ונכנסת אל תוך המפעלים כדי לגלות זאת.</desc>
+  </programme>
+  <programme start="20270102230000 +0200" stop="20270102231200 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102231200 +0200" stop="20270102233000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
+  </programme>
+  <programme start="20270102233000 +0200" stop="20270102233700 +0200" channel="euronews-HOT">
+    <title lang="he">5 דקות</title>
+    <desc lang="he">חדשות.</desc>
+  </programme>
+  <programme start="20270102233700 +0200" stop="20270103000000 +0200" channel="euronews-HOT">
+    <title lang="he">חדשות</title>
+    <desc lang="he">מהדורת חדשות קצרה לסיכום אירועי היום.</desc>
   </programme>
   <programme start="20261231000000 +0200" stop="20261231010000 +0200" channel="fox-business-HOT">
     <title lang="he">מהדורת ערב</title>
@@ -1976,137 +1928,153 @@
     <title lang="he">קאדלואו</title>
     <desc lang="he">כלכלה.</desc>
   </programme>
-  <programme start="20261230000400 +0200" stop="20261230004500 +0200" channel="history-YES">
-    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
-    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 13: עונשים חריגים: חובב מוזיקה שהשמיע מוזיקה רועשת ונענש בהאזנה למוזיקה קלאסית, ומסע הרס קטלני של חזיר שהסתיים בבית המשפט.</desc>
+  <programme start="20270102000000 +0200" stop="20270102010000 +0200" channel="fox-business-HOT">
+    <title lang="he">מהדורת ערב</title>
+    <desc lang="he">חדשות.</desc>
   </programme>
-  <programme start="20261230004500 +0200" stop="20261230012800 +0200" channel="history-YES">
-    <title lang="he">ענתיקות על הדרך 21</title>
-    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו המאתרים מציאות ברחבי ארה"ב. פרק 11: מייק וג'רזי מתלהבים מאוסף מכוניות קלסיות הנמצאות בחדר תצוגה מיוחד, ואף עורכים נסיעה ברכב מ-1908. רובי הולך לעשות עסקים בתחנת דלק.</desc>
+  <programme start="20270102010000 +0200" stop="20270102020000 +0200" channel="fox-business-HOT">
+    <title lang="he">קאדלואו</title>
+    <desc lang="he">כלכלה.</desc>
   </programme>
-  <programme start="20261230012800 +0200" stop="20261230024700 +0200" channel="history-YES">
-    <title lang="he">חייזרים מן העבר: המקורות</title>
-    <desc lang="he">חוקרי תיאוריית האסטרונאוטים הקדומים מציגים טענות שתומכות בקיומם של עולמות פנימיים בעומק כוכבנו שאיש מעולם לא ראה. האם ייתכן שחיים לצידנו עד היום ציוויליזציות מתקדמות קרוב לליבת כדור הארץ? כ' עב'.</desc>
+  <programme start="20270102020000 +0200" stop="20270102023000 +0200" channel="fox-business-HOT">
+    <title lang="he">שחקני הכוח של קלמן</title>
+    <desc lang="he">כלכלה.</desc>
   </programme>
-  <programme start="20261230024700 +0200" stop="20261230025400 +0200" channel="history-YES">
-    <title lang="he">תמונות קצרות</title>
-    <desc lang="he">בסיור מרתק בגנזך המדינה בירושלים נחשפים כמה מהמסמכים והחפצים המכוננים בתולדות ישראל, החל ממסמך הכרזת העצמאות, דרך הסכם השלום ישראל-מצרים ועד לאקדח שבו נורה רה"מ יצחק רבין ז"ל. כ' עב'.</desc>
+  <programme start="20270102023000 +0200" stop="20270102030000 +0200" channel="fox-business-HOT">
+    <title lang="he">השולחן העגול של בארון</title>
+    <desc lang="he">פיננסים.</desc>
   </programme>
-  <programme start="20261230025400 +0200" stop="20261230032500 +0200" channel="history-YES">
-    <title lang="he">קליפ טיים</title>
-    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  <programme start="20270102030000 +0200" stop="20270102033000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230032500 +0200" stop="20261230035200 +0200" channel="history-YES">
-    <title lang="he">קליפ טיים</title>
-    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  <programme start="20270102033000 +0200" stop="20270102040000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230035200 +0200" stop="20261230042400 +0200" channel="history-YES">
-    <title lang="he">קליפ טיים</title>
-    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  <programme start="20270102040000 +0200" stop="20270102043000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230042400 +0200" stop="20261230045300 +0200" channel="history-YES">
-    <title lang="he">קליפ טיים</title>
-    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  <programme start="20270102043000 +0200" stop="20270102050000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230045300 +0200" stop="20261230053400 +0200" channel="history-YES">
-    <title lang="he">שלב ההוכחות 6</title>
-    <desc lang="he">סדרה על תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 12: האם עצם מסתורי שעף מעל בסיס צבאי הוא יצור חי? האם יש יצור ימי ענק מול חופי אלבמה? האם ענן מסתורי הוא הוכחה לתכנית ממשלתית סודית?</desc>
+  <programme start="20270102050000 +0200" stop="20270102053000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230053400 +0200" stop="20261230061400 +0200" channel="history-YES">
-    <title lang="he">היסטוריה מסוכנת עם הנרי ווינקלר 2</title>
-    <desc lang="he">זוכרים שגדלתם בשנות ה-70, עידן שבו הסיכון היה חלק מהכיף? מרמפות אופניים ביתיות ומתקני שעשועים רופפים, ועד מיטות מים דליקות - מסע פרוע אל הסכנות של פעם.</desc>
+  <programme start="20270102053000 +0200" stop="20270102060000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230061400 +0200" stop="20261230065600 +0200" channel="history-YES">
-    <title lang="he">סוד חוות העב"מים 6</title>
-    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות המתרחשות בחוות "סקינווקר" ביוטה. פרק 11: לאחר שתוצאות בדיקות המעבדה חושפות רמזים מטלטלים אודות החומר הקרמי, הצוות ניצב בפני החלטה קשה אודות חקירתם את הר המישורי.</desc>
+  <programme start="20270102060000 +0200" stop="20270102063000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230065600 +0200" stop="20261230073700 +0200" channel="history-YES">
-    <title lang="he">סודות האי המקולל</title>
-    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות, דמויות אגדיות ורגעים היסטוריים סביב האי אוק. פרק 5: ב-1746, נכתב ביומן מסע מסתורי כי ייתכן שבאי הוטמן אוצר ע"י אדמירל צרפתי בעל קשר אפשרי לאבירים.</desc>
+  <programme start="20270102063000 +0200" stop="20270102070000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230073700 +0200" stop="20261230081800 +0200" channel="history-YES">
-    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
-    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 13: עונשים חריגים: חובב מוזיקה שהשמיע מוזיקה רועשת ונענש בהאזנה למוזיקה קלאסית, ומסע הרס קטלני של חזיר שהסתיים בבית המשפט.</desc>
+  <programme start="20270102070000 +0200" stop="20270102073000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230081800 +0200" stop="20261230090100 +0200" channel="history-YES">
-    <title lang="he">ענתיקות על הדרך 21</title>
-    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו המאתרים מציאות ברחבי ארה"ב. פרק 11: מייק וג'רזי מתלהבים מאוסף מכוניות קלסיות הנמצאות בחדר תצוגה מיוחד, ואף עורכים נסיעה ברכב מ-1908. רובי הולך לעשות עסקים בתחנת דלק.</desc>
+  <programme start="20270102073000 +0200" stop="20270102080000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230090100 +0200" stop="20261230102100 +0200" channel="history-YES">
-    <title lang="he">חייזרים מן העבר: המקורות</title>
-    <desc lang="he">חוקרי תיאוריית האסטרונאוטים הקדומים מציגים טענות שתומכות בקיומם של עולמות פנימיים בעומק כוכבנו שאיש מעולם לא ראה. האם ייתכן שחיים לצידנו עד היום ציוויליזציות מתקדמות קרוב לליבת כדור הארץ? כ' עב'.</desc>
+  <programme start="20270102080000 +0200" stop="20270102083000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230102100 +0200" stop="20261230110200 +0200" channel="history-YES">
-    <title lang="he">שלב ההוכחות 6</title>
-    <desc lang="he">סדרה על תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 12: האם עצם מסתורי שעף מעל בסיס צבאי הוא יצור חי? האם יש יצור ימי ענק מול חופי אלבמה? האם ענן מסתורי הוא הוכחה לתכנית ממשלתית סודית?</desc>
+  <programme start="20270102083000 +0200" stop="20270102090000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230110200 +0200" stop="20261230114300 +0200" channel="history-YES">
-    <title lang="he">היסטוריה מסוכנת עם הנרי ווינקלר 2</title>
-    <desc lang="he">זוכרים שגדלתם בשנות ה-70, עידן שבו הסיכון היה חלק מהכיף? מרמפות אופניים ביתיות ומתקני שעשועים רופפים, ועד מיטות מים דליקות - מסע פרוע אל הסכנות של פעם.</desc>
+  <programme start="20270102090000 +0200" stop="20270102093000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230114300 +0200" stop="20261230122400 +0200" channel="history-YES">
-    <title lang="he">סוד חוות העב"מים 6</title>
-    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות המתרחשות בחוות "סקינווקר" ביוטה. פרק 11: לאחר שתוצאות בדיקות המעבדה חושפות רמזים מטלטלים אודות החומר הקרמי, הצוות ניצב בפני החלטה קשה אודות חקירתם את הר המישורי.</desc>
+  <programme start="20270102093000 +0200" stop="20270102100000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230122400 +0200" stop="20261230130600 +0200" channel="history-YES">
-    <title lang="he">סודות האי המקולל</title>
-    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות, דמויות אגדיות ורגעים היסטוריים סביב האי אוק. פרק 5: ב-1746, נכתב ביומן מסע מסתורי כי ייתכן שבאי הוטמן אוצר ע"י אדמירל צרפתי בעל קשר אפשרי לאבירים.</desc>
+  <programme start="20270102100000 +0200" stop="20270102103000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230130600 +0200" stop="20261230134600 +0200" channel="history-YES">
-    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
-    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 13: עונשים חריגים: חובב מוזיקה שהשמיע מוזיקה רועשת ונענש בהאזנה למוזיקה קלאסית, ומסע הרס קטלני של חזיר שהסתיים בבית המשפט.</desc>
+  <programme start="20270102103000 +0200" stop="20270102110000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230134600 +0200" stop="20261230142900 +0200" channel="history-YES">
-    <title lang="he">ענתיקות על הדרך 21</title>
-    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו המאתרים מציאות ברחבי ארה"ב. פרק 11: מייק וג'רזי מתלהבים מאוסף מכוניות קלסיות הנמצאות בחדר תצוגה מיוחד, ואף עורכים נסיעה ברכב מ-1908. רובי הולך לעשות עסקים בתחנת דלק.</desc>
+  <programme start="20270102110000 +0200" stop="20270102113000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230142900 +0200" stop="20261230155000 +0200" channel="history-YES">
-    <title lang="he">חייזרים מן העבר: המקורות</title>
-    <desc lang="he">חוקרי תיאוריית האסטרונאוטים הקדומים מציגים טענות שתומכות בקיומם של עולמות פנימיים בעומק כוכבנו שאיש מעולם לא ראה. האם ייתכן שחיים לצידנו עד היום ציוויליזציות מתקדמות קרוב לליבת כדור הארץ? כ' עב'.</desc>
+  <programme start="20270102113000 +0200" stop="20270102120000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230155000 +0200" stop="20261230163000 +0200" channel="history-YES">
-    <title lang="he">שלב ההוכחות 6</title>
-    <desc lang="he">סדרה על תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 12: האם עצם מסתורי שעף מעל בסיס צבאי הוא יצור חי? האם יש יצור ימי ענק מול חופי אלבמה? האם ענן מסתורי הוא הוכחה לתכנית ממשלתית סודית?</desc>
+  <programme start="20270102120000 +0200" stop="20270102123000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230163000 +0200" stop="20261230171100 +0200" channel="history-YES">
-    <title lang="he">היסטוריה מסוכנת עם הנרי ווינקלר 2</title>
-    <desc lang="he">זוכרים שגדלתם בשנות ה-70, עידן שבו הסיכון היה חלק מהכיף? מרמפות אופניים ביתיות ומתקני שעשועים רופפים, ועד מיטות מים דליקות - מסע פרוע אל הסכנות של פעם.</desc>
+  <programme start="20270102123000 +0200" stop="20270102130000 +0200" channel="fox-business-HOT">
+    <title lang="he">שוטרים</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
-  <programme start="20261230171100 +0200" stop="20261230175300 +0200" channel="history-YES">
-    <title lang="he">סוד חוות העב"מים 6</title>
-    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות המתרחשות בחוות "סקינווקר" ביוטה. פרק 11: לאחר שתוצאות בדיקות המעבדה חושפות רמזים מטלטלים אודות החומר הקרמי, הצוות ניצב בפני החלטה קשה אודות חקירתם את הר המישורי.</desc>
+  <programme start="20270102130000 +0200" stop="20270102140000 +0200" channel="fox-business-HOT">
+    <title lang="he">מזג האוויר בפוקס - מהדורת סופ"ש</title>
+    <desc lang="he">תחזית מזג האוויר.</desc>
   </programme>
-  <programme start="20261230175300 +0200" stop="20261230183400 +0200" channel="history-YES">
-    <title lang="he">סודות האי המקולל</title>
-    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות, דמויות אגדיות ורגעים היסטוריים סביב האי אוק. פרק 5: ב-1746, נכתב ביומן מסע מסתורי כי ייתכן שבאי הוטמן אוצר ע"י אדמירל צרפתי בעל קשר אפשרי לאבירים.</desc>
+  <programme start="20270102140000 +0200" stop="20270102150000 +0200" channel="fox-business-HOT">
+    <title lang="he">מזג האוויר בפוקס - מהדורת סופ"ש</title>
+    <desc lang="he">תחזית מזג האוויר.</desc>
   </programme>
-  <programme start="20261230183400 +0200" stop="20261230191500 +0200" channel="history-YES">
-    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
-    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 13: עונשים חריגים: חובב מוזיקה שהשמיע מוזיקה רועשת ונענש בהאזנה למוזיקה קלאסית, ומסע הרס קטלני של חזיר שהסתיים בבית המשפט.</desc>
+  <programme start="20270102150000 +0200" stop="20270102160000 +0200" channel="fox-business-HOT">
+    <title lang="he">מזג האוויר בפוקס - מהדורת סופ"ש</title>
+    <desc lang="he">תחזית מזג האוויר.</desc>
   </programme>
-  <programme start="20261230191500 +0200" stop="20261230195800 +0200" channel="history-YES">
-    <title lang="he">ענתיקות על הדרך 21</title>
-    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו המאתרים מציאות ברחבי ארה"ב. פרק 11: מייק וג'רזי מתלהבים מאוסף מכוניות קלסיות הנמצאות בחדר תצוגה מיוחד, ואף עורכים נסיעה ברכב מ-1908. רובי הולך לעשות עסקים בתחנת דלק.</desc>
+  <programme start="20270102160000 +0200" stop="20270102163000 +0200" channel="fox-business-HOT">
+    <title lang="he">שחקני הכוח של קלמן</title>
+    <desc lang="he">כלכלה.</desc>
   </programme>
-  <programme start="20261230195800 +0200" stop="20261230211900 +0200" channel="history-YES">
-    <title lang="he">חייזרים מן העבר: המקורות</title>
-    <desc lang="he">חוקרי תיאוריית האסטרונאוטים הקדומים מציגים טענות שתומכות בקיומם של עולמות פנימיים בעומק כוכבנו שאיש מעולם לא ראה. האם ייתכן שחיים לצידנו עד היום ציוויליזציות מתקדמות קרוב לליבת כדור הארץ? כ' עב'.</desc>
+  <programme start="20270102163000 +0200" stop="20270102170000 +0200" channel="fox-business-HOT">
+    <title lang="he">השולחן העגול של בארון</title>
+    <desc lang="he">פיננסים.</desc>
   </programme>
-  <programme start="20261230211900 +0200" stop="20261230220000 +0200" channel="history-YES">
-    <title lang="he">שלב ההוכחות 6</title>
-    <desc lang="he">סדרה החוקרת תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 13: האם עקבות שנתגלו בשלג בסיביר שייכות ליצור המיתולוגי "יטי"? האם חוקר הצליח לתעד עב"מים שטסים מעל יערות הגשם באמזונס?</desc>
+  <programme start="20270102170000 +0200" stop="20270102173000 +0200" channel="fox-business-HOT">
+    <title lang="he">שחקני הכוח של קלמן</title>
+    <desc lang="he">כלכלה.</desc>
   </programme>
-  <programme start="20261230220000 +0200" stop="20261230224100 +0200" channel="history-YES">
-    <title lang="he">התעלומות הגדולות בהיסטוריה 7</title>
-    <desc lang="he">גאון בעל מוח מבריק ומעוות משתמש בפצצות תוצרת בית כדי להטיל אימה בארה"ב. למרות אחד המצודים הנרחבים ביותר בתולדות ארצות הברית, הוא מצליח להקדים את רשויות אכיפת החוק ולהישאר חופשי במשך כמעט שני עשורים.</desc>
+  <programme start="20270102173000 +0200" stop="20270102180000 +0200" channel="fox-business-HOT">
+    <title lang="he">השולחן העגול של בארון</title>
+    <desc lang="he">פיננסים.</desc>
   </programme>
-  <programme start="20261230224100 +0200" stop="20261230232200 +0200" channel="history-YES">
-    <title lang="he">סוד חוות העב"מים 6</title>
-    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות בחוות "סקינווקר" ביוטה. פרק 12: הצוות מבצע בדיקות חדשות על החומר קרמי שנתגלה בהר המישורי, וחושף ראיות המצביעות על כך שייתכן ומשהו סודי ביותר עשוי להיות קבור בחווה.</desc>
+  <programme start="20270102180000 +0200" stop="20270102190000 +0200" channel="fox-business-HOT">
+    <title lang="he">קאדלואו</title>
+    <desc lang="he">כלכלה.</desc>
   </programme>
-  <programme start="20261230232200 +0200" stop="20261231000400 +0200" channel="history-YES">
-    <title lang="he">סודות האי המקולל</title>
-    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות ורגעים היסטוריים סביב האי אוק. פרק 6: בסוף שנות ה-30, אדם בשם גילברט הדן שחקר תיאוריות הקשורות לאי, חשף כמה מהתגליות החשובות ביותר בתולדות החיפוש.</desc>
+  <programme start="20270102190000 +0200" stop="20270102200000 +0200" channel="fox-business-HOT">
+    <title lang="he">מחפשים אוצרות</title>
+    <desc lang="he">תעודה.</desc>
+  </programme>
+  <programme start="20270102200000 +0200" stop="20270102210000 +0200" channel="fox-business-HOT">
+    <title lang="he">מחפשים אוצרות</title>
+    <desc lang="he">תעודה.</desc>
+  </programme>
+  <programme start="20270102210000 +0200" stop="20270102220000 +0200" channel="fox-business-HOT">
+    <title lang="he">מחפשים אוצרות</title>
+    <desc lang="he">תעודה.</desc>
+  </programme>
+  <programme start="20270102220000 +0200" stop="20270102230000 +0200" channel="fox-business-HOT">
+    <title lang="he">מחפשים אוצרות</title>
+    <desc lang="he">תעודה.</desc>
+  </programme>
+  <programme start="20270102230000 +0200" stop="20270103000000 +0200" channel="fox-business-HOT">
+    <title lang="he">מחפשים אוצרות</title>
+    <desc lang="he">תעודה.</desc>
   </programme>
   <programme start="20261231000400 +0200" stop="20261231004400 +0200" channel="history-YES">
     <title lang="he">לא ייאמן עם דן אקרויד 2</title>
@@ -2355,5 +2323,149 @@
   <programme start="20270101234500 +0200" stop="20270102002500 +0200" channel="history-YES">
     <title lang="he">התעלומות הגדולות בהיסטוריה 7</title>
     <desc lang="he">הציור המפורסם ביותר בעולם נעלם במהלך שוד נועז ומעורר זעם ברחבי העולם ומצוד בין-לאומי אחר האחראים. במהלך החקירה בלש מבריק מתמקד בקומץ חשודים שיש להם את המניע ואת האמצעים הדרושים כדי לבצע את הגניבה.</desc>
+  </programme>
+  <programme start="20270102002500 +0200" stop="20270102010600 +0200" channel="history-YES">
+    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
+    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 11: סיפורי המצאות מבריקות וביזאריות כמו מכונית שמרחפת באוויר, פריט לבוש שעשוי ממקור הסידן האהוב עלינו וכלב-רובוט.</desc>
+  </programme>
+  <programme start="20270102010600 +0200" stop="20270102014700 +0200" channel="history-YES">
+    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
+    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 12: סיפורי מסעות יוצאי דופן: החל מסיפור מסעו של כלב בחלל, דרך סיפור הישרדות מטלטל באזור הארקטי, ועד למסעות שונים... דרך זמן.</desc>
+  </programme>
+  <programme start="20270102014700 +0200" stop="20270102022800 +0200" channel="history-YES">
+    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
+    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 13: עונשים חריגים: חובב מוזיקה שהשמיע מוזיקה רועשת ונענש בהאזנה למוזיקה קלאסית, ומסע הרס קטלני של חזיר שהסתיים בבית המשפט.</desc>
+  </programme>
+  <programme start="20270102022800 +0200" stop="20270102030800 +0200" channel="history-YES">
+    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
+    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 14 בוחן תגליות מוזרות שמסעירות את הדמיון, כמו רגליים קטועות שנתגלו על חוף הים או מציאת ראיות לקיומו של יצור זעיר מעולם אחר.</desc>
+  </programme>
+  <programme start="20270102030800 +0200" stop="20270102034900 +0200" channel="history-YES">
+    <title lang="he">לא ייאמן עם דן אקרויד 2</title>
+    <desc lang="he">השחקן דן אקרויד מגיש סדרה על אירועים ותופעות שלא ייאמנו ושקרו במציאות. פרק 15: מחזות מפתיעים: אדם שמרחף בשמיים באמצעות עשרות בלונים מחוברים לכסא, וקרקס שהמופיעים בו ניתנים לצפייה רק ע"י זכוכית מגדלת.</desc>
+  </programme>
+  <programme start="20270102034900 +0200" stop="20270102041700 +0200" channel="history-YES">
+    <title lang="he">קליפ טיים</title>
+    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  </programme>
+  <programme start="20270102041700 +0200" stop="20270102044800 +0200" channel="history-YES">
+    <title lang="he">קליפ טיים</title>
+    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  </programme>
+  <programme start="20270102044800 +0200" stop="20270102051700 +0200" channel="history-YES">
+    <title lang="he">קליפ טיים</title>
+    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  </programme>
+  <programme start="20270102051700 +0200" stop="20270102054700 +0200" channel="history-YES">
+    <title lang="he">קליפ טיים</title>
+    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  </programme>
+  <programme start="20270102054700 +0200" stop="20270102061800 +0200" channel="history-YES">
+    <title lang="he">קליפ טיים</title>
+    <desc lang="he">קליפים ישראליים, מוזיקה טובה ואווירה שעושה טוב.</desc>
+  </programme>
+  <programme start="20270102061800 +0200" stop="20270102070000 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל" החוקרת תיאוריות מרתקות, דמויות ורגעים היסטוריים סביב האי אוק. פרק 3: צבר של ראיות חדשות מעלה את הסברה כי "מכרה הכסף" נוצר ע"י פוליטיקאי אנגלי נודע מהמאה ה-17.</desc>
+  </programme>
+  <programme start="20270102070000 +0200" stop="20270102074100 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות, דמויות אגדיות ורגעים היסטוריים סביב האי אוק. האם הרמז המשמעותי ביותר לפתרון התעלומה באי מצוי בצלב עשוי עופרת שניתן למצוא עיצוב דומה לו בכל העולם?</desc>
+  </programme>
+  <programme start="20270102074100 +0200" stop="20270102082300 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות, דמויות אגדיות ורגעים היסטוריים סביב האי אוק. פרק 5: ב-1746, נכתב ביומן מסע מסתורי כי ייתכן שבאי הוטמן אוצר ע"י אדמירל צרפתי בעל קשר אפשרי לאבירים.</desc>
+  </programme>
+  <programme start="20270102082300 +0200" stop="20270102090400 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות ורגעים היסטוריים סביב האי אוק. פרק 6: בסוף שנות ה-30, אדם בשם גילברט הדן שחקר תיאוריות הקשורות לאי, חשף כמה מהתגליות החשובות ביותר בתולדות החיפוש.</desc>
+  </programme>
+  <programme start="20270102090400 +0200" stop="20270102094600 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות ורגעים היסטוריים סביב האי אוק. פרק 7: עדויות שנצברו עם הזמן מעלות את האפשרות כי שלל אוצרות נקברו באי במשך מאות שנים ע"י קבוצות שונות.</desc>
+  </programme>
+  <programme start="20270102094600 +0200" stop="20270102102700 +0200" channel="history-YES">
+    <title lang="he">סוד חוות העב"מים 6</title>
+    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות המתרחשות בחוות "סקינווקר" ביוטה. פרק 9: כאשר הצוות מפעיל מכשיר מכ"ם חדיש מעל שמי חוות סקינווקר, הוא חושף רמזים מפתיעים חדשים אודות ה"בועה" ומה שעשוי להימצא בתוך ההר.</desc>
+  </programme>
+  <programme start="20270102102700 +0200" stop="20270102110900 +0200" channel="history-YES">
+    <title lang="he">סוד חוות העב"מים 6</title>
+    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות המתרחשות בחוות "סקינווקר" ביוטה. פרק 10: הצוות עסוק בעבודת קידוח בהר המישורי, וחושף תגלית שעשויה להיות לא מן העולם הזה.</desc>
+  </programme>
+  <programme start="20270102110900 +0200" stop="20270102115000 +0200" channel="history-YES">
+    <title lang="he">סוד חוות העב"מים 6</title>
+    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות המתרחשות בחוות "סקינווקר" ביוטה. פרק 11: לאחר שתוצאות בדיקות המעבדה חושפות רמזים מטלטלים אודות החומר הקרמי, הצוות ניצב בפני החלטה קשה אודות חקירתם את הר המישורי.</desc>
+  </programme>
+  <programme start="20270102115000 +0200" stop="20270102123200 +0200" channel="history-YES">
+    <title lang="he">סוד חוות העב"מים 6</title>
+    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות בחוות "סקינווקר" ביוטה. פרק 12: הצוות מבצע בדיקות חדשות על החומר קרמי שנתגלה בהר המישורי, וחושף ראיות המצביעות על כך שייתכן ומשהו סודי ביותר עשוי להיות קבור בחווה.</desc>
+  </programme>
+  <programme start="20270102123200 +0200" stop="20270102131300 +0200" channel="history-YES">
+    <title lang="he">סוד חוות העב"מים 6</title>
+    <desc lang="he">צוות מדענים חוקר תופעות על-טבעיות בחוות "סקינווקר" ביוטה. פרק 13: לאחר קבלת נתונים חדשים ומרעישים על כלי החרס שנמצאו על גבי ההר המישורי, הצוות מבצע ניסוי אחרון על "הבועה" שמוביל לחשיפה מפתיעה במיוחד.</desc>
+  </programme>
+  <programme start="20270102131300 +0200" stop="20270102135700 +0200" channel="history-YES">
+    <title lang="he">ענתיקות על הדרך 21</title>
+    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו, המאתרים מציאות ברחבי ארה"ב. פרק 10: רובי וג'רזי נוברים בפריטי אספנות מוטוריים. מייק מאתר פריט משפחתי יקר-ערך שעבר בירושה - אופנוע "הרלי דייוידסון" בעל סיפור מרתק.</desc>
+  </programme>
+  <programme start="20270102135700 +0200" stop="20270102144000 +0200" channel="history-YES">
+    <title lang="he">ענתיקות על הדרך 21</title>
+    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו, המאתרים מציאות ברחבי ארה"ב. פרק 11: מייק וג'רזי מתלהבים מאוסף מכוניות קלסיות הנמצאות בחדר תצוגה מיוחד, ואף עורכים נסיעה ברכב מ-1908. רובי הולך לעשות עסקים בתחנת דלק.</desc>
+  </programme>
+  <programme start="20270102144000 +0200" stop="20270102152300 +0200" channel="history-YES">
+    <title lang="he">ענתיקות על הדרך 21</title>
+    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו המאתרים מציאות ברחבי ארה"ב. פרק 11: מייק וג'רזי מתלהבים מאוסף מכוניות קלסיות הנמצאות בחדר תצוגה מיוחד, ואף עורכים נסיעה ברכב מ-1908. רובי הולך לעשות עסקים בתחנת דלק.</desc>
+  </programme>
+  <programme start="20270102152300 +0200" stop="20270102160600 +0200" channel="history-YES">
+    <title lang="he">ענתיקות על הדרך 21</title>
+    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו, המאתרים מציאות ברחבי ארה"ב. פרק 13: בלוס אנג'לס, מייק ורובי נוברים במגרש גרוטאות שמתפקע עד גדותיו בפריטי אספנות. בפלורידה, האחים וולף סורקים שלל של פריטים מתחנות דלק.</desc>
+  </programme>
+  <programme start="20270102160600 +0200" stop="20270102165100 +0200" channel="history-YES">
+    <title lang="he">ענתיקות על הדרך 21</title>
+    <desc lang="he">עונה 21 למסעות מייק וולף וחבריו, המאתרים מציאות ברחבי ארה"ב. פרק 14: באחוזה באילינוי, מייק בוחן פריטים ממסבאות ישנות ומתלהב ממכונת מזל נדירה. בוורמונט, רובי וג'רזי מנסים לסגור עסקה עם חובב משאיות מאק.</desc>
+  </programme>
+  <programme start="20270102165100 +0200" stop="20270102173100 +0200" channel="history-YES">
+    <title lang="he">שלב ההוכחות 6</title>
+    <desc lang="he">סדרה החוקרת תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. האם אורות מנצנצים שנצפו בחצר הם בעצם צי של עב"מים? האם פרה שפרצה דרך גג של אסם נחטפה ע"י חוצנים? כיצד הפך אדם למומיה בזמן שיא?</desc>
+  </programme>
+  <programme start="20270102173100 +0200" stop="20270102181100 +0200" channel="history-YES">
+    <title lang="he">שלב ההוכחות 6</title>
+    <desc lang="he">סדרה על תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 11: האם היצור האגדי "ביגפוט" רדף אחרי משפחה בכביש? האם עב"ם כמעט פגע במטוס שטס מעל ניו יורק? מה ראו 400 עדי ראייה מעופף בשמים?</desc>
+  </programme>
+  <programme start="20270102181100 +0200" stop="20270102185200 +0200" channel="history-YES">
+    <title lang="he">שלב ההוכחות 6</title>
+    <desc lang="he">סדרה על תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 12: האם עצם מסתורי שעף מעל בסיס צבאי הוא יצור חי? האם יש יצור ימי ענק מול חופי אלבמה? האם ענן מסתורי הוא הוכחה לתכנית ממשלתית סודית?</desc>
+  </programme>
+  <programme start="20270102185200 +0200" stop="20270102193200 +0200" channel="history-YES">
+    <title lang="he">שלב ההוכחות 6</title>
+    <desc lang="he">סדרה החוקרת תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 13: האם עקבות שנתגלו בשלג בסיביר שייכות ליצור המיתולוגי "יטי"? האם חוקר הצליח לתעד עב"מים שטסים מעל יערות הגשם באמזונס?</desc>
+  </programme>
+  <programme start="20270102193200 +0200" stop="20270102201300 +0200" channel="history-YES">
+    <title lang="he">שלב ההוכחות 6</title>
+    <desc lang="he">סדרה על תופעות מסתוריות שתועדו בסרטונים, תמונות והקלטות אודיו. פרק 14: האם כימיקלים שנמצאו על בגדי דייגים מוכיחים כי נחטפו בידי חייזרים? האם עב"מים עוקבים אחר הצבא? מהי הדמות "השקופה" שנצפתה בבוליביה?</desc>
+  </programme>
+  <programme start="20270102201300 +0200" stop="20270102205500 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל" החוקרת תיאוריות מרתקות, דמויות ורגעים היסטוריים סביב האי אוק. פרק 3: צבר של ראיות חדשות מעלה את הסברה כי "מכרה הכסף" נוצר ע"י פוליטיקאי אנגלי נודע מהמאה ה-17.</desc>
+  </programme>
+  <programme start="20270102205500 +0200" stop="20270102213600 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות, דמויות אגדיות ורגעים היסטוריים סביב האי אוק. האם הרמז המשמעותי ביותר לפתרון התעלומה באי מצוי בצלב עשוי עופרת שניתן למצוא עיצוב דומה לו בכל העולם?</desc>
+  </programme>
+  <programme start="20270102213600 +0200" stop="20270102221800 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות, דמויות אגדיות ורגעים היסטוריים סביב האי אוק. פרק 5: ב-1746, נכתב ביומן מסע מסתורי כי ייתכן שבאי הוטמן אוצר ע"י אדמירל צרפתי בעל קשר אפשרי לאבירים.</desc>
+  </programme>
+  <programme start="20270102221800 +0200" stop="20270102225900 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות ורגעים היסטוריים סביב האי אוק. פרק 6: בסוף שנות ה-30, אדם בשם גילברט הדן שחקר תיאוריות הקשורות לאי, חשף כמה מהתגליות החשובות ביותר בתולדות החיפוש.</desc>
+  </programme>
+  <programme start="20270102225900 +0200" stop="20270102234100 +0200" channel="history-YES">
+    <title lang="he">סודות האי המקולל</title>
+    <desc lang="he">סדרת בת של "אוצר האי המקולל", החוקרת תיאוריות מרתקות ורגעים היסטוריים סביב האי אוק. פרק 7: עדויות שנצברו עם הזמן מעלות את האפשרות כי שלל אוצרות נקברו באי במשך מאות שנים ע"י קבוצות שונות.</desc>
+  </programme>
+  <programme start="20270102234100 +0200" stop="20270103002200 +0200" channel="history-YES">
+    <title lang="he">היסטוריה מסוכנת עם הנרי ווינקלר 2</title>
+    <desc lang="he">המנהגים בכיתה והטקסים שבחצר בית הספר שדורות של תלמידים קיבלו כמובן מאליו בלי לחשוב עליהם פעמיים, לטוב ולרע.</desc>
   </programme>
 </tv>
